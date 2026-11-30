@@ -1,0 +1,62 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  title: Jupyter Book 2 재현 가능 벤치마크 워크숍
+  description: 동일한 Parquet 데이터셋 기반 Pandas, Polars, DuckDB, PyArrow 성능·메모리·결과 동등성 실증 벤치마크와 Jupyter Book 2 재현 가능 웹 문서 워크숍입니다.
+  keywords: [JupyterBook, MyST, MySTMD, uv, Pandas, Polars, DuckDB, PyArrow, Parquet, benchmark, reproducible research]
+  authors:
+    - name: Sangkon Han
+      email: sigmadream@gmail.com
+  license:
+    content: CC-BY-4.0
+  references:
+    myst-guide: https://mystmd.org/guide
+    jupyter: https://docs.jupyter.org/en/latest
+
+  date: 2026-11-30
+  github: https://github.com/jupyter-book/workshop-template # Change this URL to your GitHub repository
+  edit_url: 
+  
+  plugins:
+    - https://github.com/jupyter-book/myst-plugins/releases/download/page-last-updatedv1.1/page-last-updated.mjs
+  
+  # exports and downloads
+  # exports:
+  #   - format: typst
+  #     template: lapreprint-typst
+  #     output: exports/book.pdf
+  #     id: output-pdf
+
+  # Jupyter Notebook configuration
+  jupyter:
+    binder:
+      repo: https://github.com/executablebooks/thebe-binder-base
+
+  toc:
+    - file: index.md                      # the landing page
+    - file: content/intro.md
+    - file: content/cheat-sheet.md
+    - file: content/hands-on.md
+    - file: content/benchmark_dataframe_engines.md
+    - file: content/benchmark_notebook.ipynb
+  abbreviations:
+    JB2: Jupyter Book 2
+    CI/CD: Continuous Integration/Continuous Deployment
+    GHA: GitHub Actions
+    GH: GitHub
+    IDE: Integrated Development Environment
+    VSC: Visual Studio Code
+    CLI: command line interface
+    RSS: Resident Set Size
+    
+site:
+  template: book-theme
+  options:
+    style: ./style/custom.css
+    folders: false
+    hide_authors: true
+  parts: 
+    footer: style/footer.md
+  actions:
+    - title: Feedback
+      url: https://github.com/jupyter-book/workshop-template/issues

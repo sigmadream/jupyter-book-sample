@@ -1,0 +1,32 @@
+[project]
+name = "workshop-template"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sangkon Han", email = "sigmadream@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "altair>=6.3.0",
+    "duckdb>=2.0.1",
+    "jupyterlab>=4.6.6",
+    "jupyterlab-git>=0.55.0",
+    "jupyterlab-myst>=2.7.0",
+    "jupytext>=1.19.7",
+    "matplotlib>=3.11.2",
+    "mystmd>=1.14.0",
+    "pandas>=3.1.1",
+    "polars>=2.2.0",
+    "psutil>=7.2.2",
+    "pyarrow>=26.0.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+]
