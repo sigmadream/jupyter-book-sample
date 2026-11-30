@@ -35,6 +35,7 @@ project:
   toc:
     - file: index.md                      # the landing page
     - file: content/intro.md
+    - file: content/jupyter-arch.md
     - file: content/cheat-sheet.md
     - file: content/hands-on.md
     - file: content/benchmark_dataframe_engines.md
