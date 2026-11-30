@@ -1,12 +1,12 @@
 ---
-title: 워크숍 소개
+title: Hands-On 소개
 subtitle: Jupyter Book 2와 MyST로 구축하는 재현 가능한 웹 문서
 ---
 
 (workshop-intro)=
-# 워크숍 소개
+# Hands-On 소개
 
-본 워크숍은 주피터 북 2(Jupyter Book 2)와 마리스트(MyST Markdown), 그리고 파이썬(Python) 패키지 관리자 `uv`를 활용하여 재현 가능한 기술·학술 웹 문서를 작성하고 배포하는 전 과정을 다룹니다. 코드와 설명 문서가 분리되어 발생하는 수치 불일치 문제를 해결하고, 누구나 동일한 결과를 검증할 수 있는 신뢰성 높은 문서를 만드는 데 초점을 맞춥니다.
+본 Hands-On은 주피터 북 2(Jupyter Book 2)와 마리스트(MyST Markdown), 그리고 파이썬(Python) 패키지 관리자 `uv`를 활용하여 재현 가능한 기술·학술 웹 문서를 작성하고 배포하는 전 과정을 다룹니다. 코드와 설명 문서가 분리되어 발생하는 수치 불일치 문제를 해결하고, 누구나 동일한 결과를 검증할 수 있는 신뢰성 높은 문서를 만드는 데 초점을 맞춥니다.
 
 ## 1. 왜 재현 가능한 웹 문서인가요?
 
@@ -19,7 +19,7 @@ subtitle: Jupyter Book 2와 MyST로 구축하는 재현 가능한 웹 문서
 3. 구조화된 교차 참조(cross-reference): 그림, 표, 수식, 섹션, 참고문헌을 명시적 라벨로 연결하여 번호가 자동으로 관리되며, 웹 화면에서 마우스 오버 미리보기를 제공합니다.
 4. 자동화된 검증과 배포: `uv`의 잠금 파일(`uv.lock`)로 실행 환경을 고정하고, 깃허브 액션(GitHub Actions)을 통해 문서 빌드와 깃허브 페이지(GitHub Pages) 배포를 자동화합니다.
 
-## 2. 이 워크숍의 구성
+## 2. 이 Hands-On의 구성
 
 본 문서는 개념 이해부터 실전 벤치마크 보고서 작성까지 네 단계로 이어집니다.
 
@@ -39,5 +39,5 @@ subtitle: Jupyter Book 2와 MyST로 구축하는 재현 가능한 웹 문서
 - Typst 기반 PDF 빌드: `uv run myst build --pdf`
 
 :::{tip} 공식 문서 안내
-본 워크숍은 실습 중심의 안내서이며, 모든 세부 옵션과 고급 확장 기능은 [Jupyter Book 2 공식 문서](https://next.jupyterbook.org/)와 [MyST 공식 가이드](https://mystmd.org/guide)를 함께 참고하시기 바랍니다.
+본 Hands-On은 실습 중심의 안내서이며, 모든 세부 옵션과 고급 확장 기능은 [Jupyter Book 2 공식 문서](https://next.jupyterbook.org/)와 [MyST 공식 가이드](https://mystmd.org/guide)를 함께 참고하시기 바랍니다.
 :::

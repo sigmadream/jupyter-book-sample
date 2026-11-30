@@ -1,5 +1,5 @@
 ---
-title: Jupyter Book 2 재현 가능 벤치마크 워크숍
+title: Jupyter Book 2 재현 가능 벤치마크 Hands-On
 site:
   hide_outline: true
   hide_toc: true
@@ -8,20 +8,20 @@ site:
 
 <div style="text-align: center;">
 
-# Jupyter Book 2 재현 가능 벤치마크 워크숍
+# Jupyter Book 2 재현 가능 벤치마크 Hands-On
 
 </div>
 
 
 <div style="text-align: center; font-size: 1.1em; margin-bottom: 1.5rem;">
-동일한 Parquet 데이터셋 기반 Pandas, Polars, DuckDB, PyArrow 실증 벤치마크와 재현 가능한 웹 문서 작성 워크숍
+동일한 Parquet 데이터셋 기반 Pandas, Polars, DuckDB, PyArrow 실증 벤치마크와 재현 가능한 웹 문서 작성 Hands-On
 </div>
 
 <div style="text-align: center; margin-bottom: 2rem;">
 Sangkon Han
 </div>
 
-## 워크숍 안내
+## Hands-On 안내
 
 본 웹 문서는 주피터 북 2(Jupyter Book 2)와 마리스트(MyST Markdown), 그리고 파이썬(Python) 패키지 관리자 `uv`를 결합하여 재현 가능한 기술 문서를 작성하는 과정을 다룹니다. 형식적인 연습 문제 대신 판다스(Pandas), 폴라스(Polars), 덕디비(DuckDB), 파이애로우(PyArrow) 4개 엔진을 1만~100만 행 규모의 동일한 파케이(Parquet) 데이터셋에서 실측하고 검증한 벤치마크 페이지를 중심으로 구성하였습니다.
 

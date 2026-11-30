@@ -1,8 +1,8 @@
 # See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
-  title: Jupyter Book 2 재현 가능 벤치마크 워크숍
-  description: 동일한 Parquet 데이터셋 기반 Pandas, Polars, DuckDB, PyArrow 성능·메모리·결과 동등성 실증 벤치마크와 Jupyter Book 2 재현 가능 웹 문서 워크숍입니다.
+  title: Jupyter Book 2 재현 가능 벤치마크 Hands-On
+  description: 동일한 Parquet 데이터셋 기반 Pandas, Polars, DuckDB, PyArrow 성능·메모리·결과 동등성 실증 벤치마크와 Jupyter Book 2 재현 가능 웹 문서 Hands-On입니다.
   keywords: [JupyterBook, MyST, MySTMD, uv, Pandas, Polars, DuckDB, PyArrow, Parquet, benchmark, reproducible research]
   authors:
     - name: Sangkon Han

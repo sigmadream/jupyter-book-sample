@@ -1,4 +1,4 @@
-# Jupyter Book 2 재현 가능 벤치마크 워크숍
+# Jupyter Book 2 재현 가능 벤치마크 Hands-On
 
 > 본 저장소는 주피터 북 2(Jupyter Book 2)와 마리스트(MyST Markdown)를 활용하여 재현 가능한 웹 문서를 작성하고 배포하는 예제입니다. 판다스(Pandas), 폴라스(Polars), 덕디비(DuckDB), 파이애로우(PyArrow) 4개 파이썬(Python) 데이터 처리 엔진의 성능, 메모리, 결과 동등성을 실증적으로 비교하는 벤치마크 문서를 포함하고 있습니다.
 
@@ -7,7 +7,7 @@
 ```text
 /
 ├── content/
-│   ├── intro.md                        # 워크숍 소개
+│   ├── intro.md                        # Hands-On 소개
 │   ├── cheat-sheet.md                  # MyST Markdown 핵심 문법 치트 시트
 │   ├── hands-on.md                     # 단계별 제작 레슨
 │   ├── benchmark_dataframe_engines.md  # 실증 벤치마크 본문(MyST Markdown)
