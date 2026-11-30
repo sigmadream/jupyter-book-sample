@@ -66,7 +66,7 @@ uv run jupyter book
 jupyter book init --gh-pages
 ```
 
-### 4. 코드 포맷팅
+### 코드 포맷팅
 
 파이썬 소스 코드는 `black`을 사용하여 일관된 스타일로 관리합니다.
 
