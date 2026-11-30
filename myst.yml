@@ -14,7 +14,7 @@ project:
     jupyter: https://docs.jupyter.org/en/latest
 
   date: 2026-11-30
-  github: https://github.com/jupyter-book/workshop-template # Change this URL to your GitHub repository
+  github: https://github.com/sigmadream/jupyter-book-sample # Change this URL to your GitHub repository
   edit_url: 
   
   plugins:
@@ -50,8 +50,10 @@ project:
     RSS: Resident Set Size
     
 site:
+  title: PNU 2026
   template: book-theme
   options:
+    logo_text: PNU 2026
     style: ./style/custom.css
     folders: false
     hide_authors: true
@@ -59,4 +61,4 @@ site:
     footer: style/footer.md
   actions:
     - title: Feedback
-      url: https://github.com/jupyter-book/workshop-template/issues
+      url: https://github.com/sigmadream/jupyter-book-sample/issues

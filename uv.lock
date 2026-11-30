@@ -665,6 +665,22 @@ wheels = [
 ]
 
 [[package]]
+name = "jupyter-book"
+version = "2.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "ipykernel" },
+    { name = "jupyter-core" },
+    { name = "jupyter-server" },
+    { name = "nodeenv" },
+    { name = "platformdirs" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/0d/dc/298a5b8223afa29b5a49436d721064bf6d4821a3ee8056dfb242aa356fa9/jupyter_book-2.2.0.tar.gz", hash = "sha256:a6f847f3a6d0054cadf41dd45eae40ea18c30a6c66b7f502f0c1b28bdb6a6aae", size = 3424207, upload-time = "2026-11-25T15:18:42.971Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/89/ef/3873f560aeb18831d47319748db117c8717308ddbd131d9880c2c715f284/jupyter_book-2.2.0-py3-none-any.whl", hash = "sha256:93841bb53ca033abb86d8cf1989eff8f00cc3c8aac2c6be2cbc3e1e3b5d527f5", size = 2824312, upload-time = "2026-11-25T15:18:38.785Z" },
+]
+
+[[package]]
 name = "jupyter-builder"
 version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1905,6 +1921,7 @@ source = { editable = "." }
 dependencies = [
     { name = "altair" },
     { name = "duckdb" },
+    { name = "jupyter-book" },
     { name = "jupyterlab" },
     { name = "jupyterlab-git" },
     { name = "jupyterlab-myst" },
@@ -1926,6 +1943,7 @@ dev = [
 requires-dist = [
     { name = "altair", specifier = ">=6.3.0" },
     { name = "duckdb", specifier = ">=2.0.1" },
+    { name = "jupyter-book", specifier = ">=2.2.0" },
     { name = "jupyterlab", specifier = ">=4.6.6" },
     { name = "jupyterlab-git", specifier = ">=0.55.0" },
     { name = "jupyterlab-myst", specifier = ">=2.7.0" },

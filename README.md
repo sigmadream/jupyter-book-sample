@@ -61,8 +61,9 @@ uv run -m workshop_template.benchmark.plot
 
 ```bash
 uv run jupyter lab
-uv run myst start
-uv run myst build
+uv run jupyter book
+uv run jupyter book 
+jupyter book init --gh-pages
 ```
 
 ### 4. 코드 포맷팅
